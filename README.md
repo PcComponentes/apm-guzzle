@@ -1,5 +1,7 @@
 # Elastic APM for Guzzle
 
+> **This package has been abandoned** in favor of the official Elastic APM PHP agent. See [elastic/apm-agent-php](https://github.com/elastic/apm-agent-php).
+
 This library supports Span traces of HTTP calls and distributed traces with [Guzzle](https://github.com/guzzle/guzzle).
 
 ## Installation
